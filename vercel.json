@@ -1,1 +1,10 @@
-yhjuyghujyuytu
+
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "",
+      "permanent": false
+    }
+  ]
+}
