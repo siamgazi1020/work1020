@@ -31,7 +31,7 @@
     },
     {
       "source": "/(.*)",
-      "destination": "https://cdn.linkbuzz.online/desivip/",
+      "destination": "https://cdn.linkbuzz.online/dotcom/",
       "permanent": false
     }
   ]
